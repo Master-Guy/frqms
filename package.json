@@ -164,6 +164,10 @@
     "css-what": "^8.1.0",
     "glob": "^14.0.6",
     "minimatch@>=9": "^11.0.8",
-    "rimraf@3": "^6.1.4"
+    "rimraf@3": "^6.1.4",
+    "css-select": "^7.0.0",
+    "renderkid": {
+      "htmlparser2": "^12.0.0"
+    }
   }
 }
