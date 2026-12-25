@@ -1,7 +1,6 @@
 import "./Welcome.css"
-import { React } from "react"
-import { Button } from 'react-native';
 
+import { Button } from 'react-native';
 import {
     Link,
 } from "react-router-dom"

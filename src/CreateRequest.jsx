@@ -43,7 +43,7 @@ export default class NewRequest extends React.Component {
         console.log(this.state.queueItems)
         return (
             <div>
-                {this.state.queueItems.map(qi => <QueueItem qi={qi} />)}
+                {this.state.queueItems.map(qi => <QueueItem key={qi.uuid} qi={qi} />)}
             </div>
         )
     }
