@@ -1,20 +1,19 @@
 import "./App.css"
 
 import React from "react"
-import { hot } from "react-hot-loader/root"
 import {
     Text,
 } from "react-native"
 import {
     BrowserRouter,
     Route,
-    Switch,
+    Routes,
 } from "react-router-dom"
 
-import { ReactComponent as BrandSvg } from "./brand.svg"
-import Welcome from "./Welcome.js"
-import ClientForm from "./ClientForm.js"
-import CreateRequest from "./CreateRequest.js"
+import BrandSvg from "./brand.svg?react"
+import ClientForm from "./ClientForm.jsx"
+import CreateRequest from "./CreateRequest.jsx"
+import Welcome from "./Welcome.jsx"
 
 function NonActive() {
     return (
@@ -35,10 +34,10 @@ function App() {
                     </div>
                 </div>
                 <div className='mainContent'>
-                    <Switch>
-                        <Route exact path="/" component={Welcome} />
-                        <Route path="/client" component={ClientForm} />
-                    </Switch>
+                    <Routes>
+                        <Route path="/" element={<Welcome />} />
+                        <Route path="/client" element={<ClientForm />} />
+                    </Routes>
                     <CreateRequest />
                 </div>
             </div>
@@ -46,4 +45,4 @@ function App() {
     )
 }
 
-export default hot(App)
+export default App
